@@ -1,0 +1,24 @@
+{
+  "query": "pytest playwright mitmproxy",
+  "stats_text": "About 3 results (0.12 seconds)",
+  "results": [
+    {
+      "title": "Mock Result 1: Pytest + Playwright + mitmproxy UI Testing",
+      "url": "https://example.com/pytest-playwright-mitmproxy",
+      "display_url": "https://example.com › pytest-playwright-mitmproxy",
+      "snippet": "Deterministic search result served locally by mitmproxy. The real Google search backend is never called for /search."
+    },
+    {
+      "title": "Mock Result 2: Isolated Browser Tests with pytest-playwright",
+      "url": "https://example.com/isolated-playwright-tests",
+      "display_url": "https://example.com › isolated-playwright-tests",
+      "snippet": "Pre-generated HTML fixture for verifying Google search UI rendering, links and snippets without live result data."
+    },
+    {
+      "title": "Mock Result 3: HTTPS Traffic Interception with mitmproxy",
+      "url": "https://example.com/mitmproxy-https-interception",
+      "display_url": "https://example.com › mitmproxy-https-interception",
+      "snippet": "A third canned item used to assert result count, ordering and text content in automated browser checks."
+    }
+  ]
+}

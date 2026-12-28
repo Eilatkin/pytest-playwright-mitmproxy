@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #202124; background: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+    .topbar { display: flex; justify-content: flex-end; align-items: center; gap: 20px; padding: 18px 28px; font-size: 13px; color: #3c4043; }
+    .center { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 20px 110px; }
+    .logo { font-size: 92px; font-weight: 500; letter-spacing: -6px; line-height: 1.1; margin-bottom: 26px; user-select: none; font-family: 'Product Sans', Arial, sans-serif; }
+    form.tsf { width: 100%; max-width: 584px; display: flex; flex-direction: column; align-items: center; }
+    .input-wrap { width: 100%; display: flex; align-items: center; border: 1px solid #dfe1e5; border-radius: 24px; padding: 6px 16px; box-shadow: none; background: #fff; }
+    .input-wrap:hover { box-shadow: 0 1px 6px rgba(32, 33, 36, 0.18); border-color: rgba(223, 225, 229, 0); }
+    .input-wrap:focus-within { box-shadow: 0 1px 6px rgba(32, 33, 36, 0.22); border-color: transparent; }
+    .search-icon { width: 20px; height: 20px; margin-right: 12px; fill: #9aa0a6; flex-shrink: 0; }
+    textarea[name="q"] { flex: 1; border: 0; outline: 0; resize: none; font-size: 16px; line-height: 24px; padding: 7px 0; color: #202124; background: transparent; font-family: inherit; }
+    .buttons { margin-top: 28px; display: flex; gap: 12px; }
+    button[type="submit"] { background: #f8f9fa; color: #3c4043; border: 1px solid #f8f9fa; border-radius: 4px; height: 36px; padding: 0 16px; font-size: 14px; cursor: pointer; font-family: inherit; }
+    button[type="submit"]:hover { border-color: #dadce0; box-shadow: 0 1px 1px rgba(0,0,0,0.1); background: #f8f9fa; }
+    .footer { background: #f2f2f2; border-top: 1px solid #dadce0; color: #70757a; font-size: 14px; padding: 14px 30px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>Gmail</span><span>Images</span></div>
+  <div class="center">
+    <div class="logo" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></div>
+    <form class="tsf" id="searchform" action="/search" method="get" role="search">
+      <div class="input-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <textarea name="q" rows="1" aria-label="Search" title="Search" autocomplete="off"></textarea>
+      </div>
+      <div class="buttons">
+        <button type="submit" name="btnK" value="Google Search" aria-label="Google Search">Google Search</button>
+        <button type="submit" name="btnI" value="I&#x27;m Feeling Lucky" aria-label="I&#x27;m Feeling Lucky">I&#x27;m Feeling Lucky</button>
+      </div>
+    </form>
+  </div>
+  <footer class="footer"><span>Local Google UI fixture</span><span>Mocked by mitmproxy</span></footer>
+  <script>
+    // Mirrors google.com's textarea behaviour: Enter submits, Shift+Enter adds a line break.
+    document.querySelector('textarea[name="q"]').addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' && !event.shiftKey) {
+        event.preventDefault();
+        event.currentTarget.form.requestSubmit();
+      }
+    });
+  </script>
+</body>
+</html>

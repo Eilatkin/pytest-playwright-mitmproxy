@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pytest playwright mitmproxy - Google Search</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #202124;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+    header {
+      border-bottom: 1px solid #ebebeb;
+      padding: 20px 32px 0;
+    }
+    .header-row { display: flex; align-items: center; gap: 40px; }
+    .logo { font-size: 26px; font-weight: 500; letter-spacing: -1px; white-space: nowrap; }
+    .logo span:nth-child(1), .logo span:nth-child(4) { color: #4285f4; }
+    .logo span:nth-child(2), .logo span:nth-child(6) { color: #ea4335; }
+    .logo span:nth-child(3) { color: #fbbc05; }
+    .logo span:nth-child(5) { color: #34a853; }
+    form[role="search"] { display: flex; align-items: center; flex: 1; max-width: 692px; }
+    input[name="q"] {
+      width: 100%;
+      border: 1px solid #dfe1e5;
+      border-radius: 24px;
+      padding: 11px 20px;
+      font-size: 16px;
+      outline: none;
+    }
+    input[name="q"]:focus { border-color: #4285f4; box-shadow: 0 1px 6px rgba(32, 33, 36, 0.2); }
+    button[type="submit"] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    nav { margin: 18px 0 0 130px; color: #70757a; font-size: 13px; }
+    nav span { display: inline-block; padding: 0 14px 12px; }
+    nav .active { color: #1a73e8; border-bottom: 3px solid #1a73e8; font-weight: 500; }
+    main { margin-left: 162px; max-width: 652px; padding-top: 12px; }
+    #result-stats { color: #70757a; font-size: 13px; margin: 12px 0 22px; }
+    .g { padding: 0 0 28px; margin: 0 0 4px; }
+    .yuRUbf a { text-decoration: none; }
+    .yuRUbf a:hover h3 { text-decoration: underline; }
+    h3.LC20lb { color: #1a0dab; font-size: 20px; font-weight: 400; line-height: 1.3; margin: 0 0 6px; }
+    .result-url { color: #4d5156; font-size: 13px; margin-bottom: 6px; }
+    .VwiC3b { color: #4d5156; font-size: 14px; line-height: 1.58; }
+    footer { border-top: 1px solid #dadce0; background: #f2f2f2; color: #70757a; margin-top: 30px; padding: 14px 32px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-row">
+      <div class="logo" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+      <form action="/search" method="get" role="search">
+        <input type="text" name="q" value="pytest playwright mitmproxy" aria-label="Search" autocomplete="off">
+        <button type="submit" aria-label="Google Search">Search</button>
+      </form>
+    </div>
+    <nav aria-label="Search categories">
+      <span class="active">All</span><span>Images</span><span>News</span><span>Videos</span><span>Maps</span>
+    </nav>
+  </header>
+  <main id="main">
+    <div id="result-stats">About 3 results (0.12 seconds)</div>
+    <div id="search">
+      <div class="MjjYud">
+        <div class="g" data-result-index="1">
+          <div class="yuRUbf">
+            <a class="result-link" href="https://example.com/pytest-playwright-mitmproxy">
+              <h3 class="LC20lb">Mock Result 1: Pytest + Playwright + mitmproxy UI Testing</h3>
+            </a>
+          </div>
+          <div class="qLRx3b result-url">https://example.com › pytest-playwright-mitmproxy</div>
+          <div class="VwiC3b result-snippet">Deterministic search result served locally by mitmproxy. The real Google search backend is never called for /search.</div>
+        </div>
+      </div>
+      <div class="MjjYud">
+        <div class="g" data-result-index="2">
+          <div class="yuRUbf">
+            <a class="result-link" href="https://example.com/isolated-playwright-tests">
+              <h3 class="LC20lb">Mock Result 2: Isolated Browser Tests with pytest-playwright</h3>
+            </a>
+          </div>
+          <div class="qLRx3b result-url">https://example.com › isolated-playwright-tests</div>
+          <div class="VwiC3b result-snippet">Pre-generated HTML fixture for verifying Google search UI rendering, links and snippets without live result data.</div>
+        </div>
+      </div>
+      <div class="MjjYud">
+        <div class="g" data-result-index="3">
+          <div class="yuRUbf">
+            <a class="result-link" href="https://example.com/mitmproxy-https-interception">
+              <h3 class="LC20lb">Mock Result 3: HTTPS Traffic Interception with mitmproxy</h3>
+            </a>
+          </div>
+          <div class="qLRx3b result-url">https://example.com › mitmproxy-https-interception</div>
+          <div class="VwiC3b result-snippet">A third canned item used to assert result count, ordering and text content in automated browser checks.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>Mocked search results fixture — generated locally, not retrieved from Google Search.</footer>
+</body>
+</html>

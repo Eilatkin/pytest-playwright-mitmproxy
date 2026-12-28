@@ -1,0 +1,4 @@
+mitmproxy>=11.1,<13
+playwright>=1.50,<2
+pytest>=8.0,<10
+pytest-playwright>=0.7,<0.11

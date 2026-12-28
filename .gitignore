@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Test artifacts
+test-results/
+playwright-report/
+
+# Local mitmproxy CA / config
+.mitmproxy/
+
+# IDE
+.idea/
+.vscode/
